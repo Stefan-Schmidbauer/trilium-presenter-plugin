@@ -30,3 +30,6 @@ ssc_theme/
 .DS_Store
 .pytest_cache/
 .ruff_cache/
+
+# Editor
+/.vscode/
