@@ -181,3 +181,5 @@ Built with [Claude Code](https://claude.ai/claude-code) as co-author.
 ## License
 
 MIT -- see [LICENSE](LICENSE)
+
+Private project, not part of any commercial offering; provided free of charge and as is, without warranty or support commitment.
